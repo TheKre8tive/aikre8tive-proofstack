@@ -13,3 +13,6 @@ This repository auto-generates a PDF of the CLAIM_OF_ORIGIN via GitHub Actions:
 👉 [See Actions](https://github.com/TheKre8tive/AiKre8tive-ProofStack/actions)
 
 Signed: **#MrGGTP**
+
+## 📄 PDF Export
+[View CLAIM_OF_ORIGIN.pdf](./CLAIM_OF_ORIGIN.pdf)
