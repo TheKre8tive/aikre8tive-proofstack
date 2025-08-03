@@ -1,2 +1,1 @@
-Sun Aug  3 19:08:20 EDT 2025: LEGYC Trace notarized by #MrGGTP
-Sun Aug  3 19:09:39 EDT 2025: LEGYC Trace notarized by #MrGGTP
+e5704415d1596b6ff78d4a16beb708ec712961458c326e15e3dc321abe2c1830  CLAIM_OF_ORIGIN.md
